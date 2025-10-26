@@ -1,0 +1,1 @@
+# Escritos.AI\n\nGenerador de textos con IA. Ejecutar con:\n```bash\nnpm install\nnpm run dev\n```
